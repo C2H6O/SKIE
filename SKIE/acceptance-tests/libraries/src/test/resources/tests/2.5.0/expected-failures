@@ -556,15 +556,11 @@ com.freeletics.flowredux2:flowredux-iosarm64
 # Seems like something broke in Kotlin
 > e: java.lang.IllegalStateException: IrSimpleFunctionSymbolImpl is already bound. Signature: null. Owner: FUN FAKE_OVERRIDE name:forwardInvocation visibility:public modality:OPEN <> (<this>:platform.darwin.NSObject, anInvocation:platform.Foundation.NSInvocation?) returnType:kotlin.Unit [external,fake_override]
 com.github.anastr:speedometer-iosarm64
-com.github.terrakok:kmm-essentials-iosarm64
 com.hexascribe:chatbot-builder-iosarm64
 com.highcapable.betterandroid:compose-multiplatform-iosarm64
 com.thebluekernel.common:core-iosarm64
 com.thebluekernel.common:websocket-iosarm64
-dev.icerock.moko:maps-google-iosarm64
-dev.icerock.moko:maps-mapbox-iosarm64
 dev.icerock.moko:media-compose-iosarm64
-dev.icerock.moko:web3-iosarm64
 dev.icerock.moko:widgets-permissions-iosarm64
 eu.codlab.moko:permissions-iosarm64
 eu.codlab:kotlin-permissions-bluetooth-iosarm64
@@ -583,8 +579,40 @@ io.github.pablichjenkov:templato-components-iosarm64
 io.github.ariefannur:guyub-iosarm64
 io.github.colagom:kowet-iosarm64
 io.github.colagom:shared-iosarm64
-com.apollographql.apollo3:apollo-runtime-kotlin-iosarm64
 com.charleex.notifikations:notifications-iosarm64
 com.darkrockstudios:mpfilepicker-iosarm64
+
+## >= 2.5.0 --------------------------
+
+# Depends on a klib built before Kotlin 1.6.0, which Kotlin 2.5 no longer loads. Fails without SKIE too.
+> The current Kotlin compiler can consume libraries produced by at least 1.6.0 compiler.
+ai.wandering.scoop:v1-iosarm64
+app.softwork:ratelimit-iosarm64
+au.com.redcrew.apisdkcreator:http-api-client-iosarm64
+cloud.proxi:shared-iosArm64
+com.intsoftdev:sdknrservices-iosarm64
+com.intsoftdev:sdknrstations-iosarm64
+com.mobilejazz:harmony-kotlin-iosarm64
+com.unflow:shared-iosarm64
+dev.petuska:kon-serialization-iosarm64
+garden.orto:ofm-iosarm64
+io.data2viz.d2v:d2v-interpolate-iosArm64
+io.data2viz.d2v:d2v-scale-iosArm64
+io.data2viz.d2v:d2v-time-format-iosArm64
+io.data2viz.d2v:d2v-time-iosArm64
+io.github.nomisrev:arrow-fx-coroutines-utils-iosarm64
+io.github.sunny-chung:kotlite-interpreter-iosarm64
+io.github.sunny-chung:kotlite-stdlib-iosarm64
+io.islandtime:serialization-extensions-iosArm64
+me.sebj:Time-iosarm64
+org.drewcarlson:tmdb-api-iosarm64
+org.kodein.log:kodein-log-iosarm64
+pl.allegro.mobile:json-logic-kmp-iosarm64
+ru.dimsuz:yolk-sqldelight-extensions-iosarm64
+tech.skot:model-iosarm64
+
+# Fork of dev.icerock.moko:web3. Same Kotlin bug as the >= 2.3.20 section.
+> e: java.lang.IllegalStateException: IrSimpleFunctionSymbolImpl is already bound. Signature: null. Owner: FUN FAKE_OVERRIDE name:forwardInvocation visibility:public modality:OPEN <> (<this>:platform.darwin.NSObject, anInvocation:platform.Foundation.NSInvocation?) returnType:kotlin.Unit [external,fake_override]
+io.github.luca992.dev.icerock.moko:web3-iosarm64
 
 ## --------------------------
